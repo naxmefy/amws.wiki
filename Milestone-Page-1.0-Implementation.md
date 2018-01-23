@@ -1,4 +1,4 @@
-# See spec: https://developer.amazonservices.de/
+# Amazon Developer: https://developer.amazonservices.de/
 
 * [Amazon MWS Developerguide](http://docs.developer.amazonservices.com/en_DE/dev_guide/index.html)
 * [MWS for delivery through Amazon](http://docs.developer.amazonservices.com/en_DE/fba_guide/index.html)
